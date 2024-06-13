@@ -1,4 +1,4 @@
-## 👋 Namaste, I'm <a href="https://onlyanand10.github.io/portfolio/"> <b style="color:red;">Anand Suryawanshi </b></a>
+## 👋 Namaste, I'm <a href="https://aanand10.github.io/portfolio/"> <b style="color:red;">Anand Suryawanshi </b></a>
 
 ### Hi there 👋, I'm Anand Suryawanshi
 
