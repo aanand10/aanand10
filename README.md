@@ -1,4 +1,4 @@
-<p><a href="https://aanand10.github.io/portfolio/"><picture><source media="(max-width: 600px)" srcset="map-phone.svg"><img src="map.svg" width="100%" alt="Payments now, maps before. A dotted globe with payment routes arriving in Bengaluru."></picture></a></p>
+<p><a href="https://aanand10.github.io/portfolio/"><picture><source media="(max-width: 600px)" srcset="globe-phone.svg"><img src="globe.svg" width="100%" alt="Payments now, maps before. A dotted globe with payment routes arriving in Bengaluru by Visa, Apple Pay, Google Pay and Mastercard."></picture></a></p>
 
 I'm a Senior Frontend Engineer at Razorpay in Bengaluru. I work on cross-border payments: checkout, Google Pay, Apple Pay, and the merchant dashboard.
 
